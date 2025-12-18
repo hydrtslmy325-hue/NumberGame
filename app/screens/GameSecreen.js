@@ -17,6 +17,7 @@ export default function GameScreen({gohome}){
       if(chanse===0){
         Alert.alert(`${random} GameOver the number is :`)
         gohome()
+        return;
       }
   
       if(userinput > random){
@@ -54,12 +55,7 @@ export default function GameScreen({gohome}){
 
 }const styles = StyleSheet.create({
 
-  inputtext:{
-   paddingHorizontal:15,
-    marginVertical:10,
-    borderWidth:1,
-    fontSize:17,
-  },
+
   tocc1:{
     margin:50,
 
