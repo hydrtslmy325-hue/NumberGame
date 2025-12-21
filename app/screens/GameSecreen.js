@@ -56,15 +56,4 @@ export default function GameScreen({gohome}){
 }const styles = StyleSheet.create({
 
 
-  tocc1:{
-    margin:50,
-
-    alignItems:'center',
-    backgroundColor:"#4f41e9ff",
-    borderRadius:8,
-    paddingHorizontal:15,
-    paddingVertical:10,
-    width:200,
-    
-  }
 });
